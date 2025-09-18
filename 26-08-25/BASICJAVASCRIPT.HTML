@@ -1,0 +1,32 @@
+ <!DOCTYPE html>
+ <html> 
+ <head>
+    <style>
+        #output {
+            color: blueviolet;
+            font-size: large;
+        }
+    </style>
+ </head>
+
+ <BODY>
+    <H3>ENTER YOUR NAME</H3>
+    <input type="text" id="nameinput" placeholder="enter your name">
+    <input type="text"id="hey" placeholder="enter your number">
+    <button onclick="printname()">submit</button>
+    <div id="output"></div>
+    <div id="heyoutput"></div>
+    <script>
+   function printname() {
+    const name= document.getElementById("nameinput").value;
+    console.log(name)
+    document.getElementById("output").innerText= name;
+    const number=document.getElementById("hey").value;
+    document.getElementById("heyoutput").innerText= number;
+    
+   }
+    </script>
+
+
+ </BODY>
+ </html>

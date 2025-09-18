@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navbar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            background-color: #333;
+            overflow: hidden;
+        }
+        .navbar a {
+            float: left;
+            display: block;
+            color: blueviolet;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        .navbar a:hover {
+            background-color: #575757;
+        } 
+        .heading{ color: blueviolet;}
+        .subhead{color:blueviolet;}
+        .banner {
+      background-image: url('data:image/jpeg;base64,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'); /* Replace with your image */
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .banner h1 {
+      font-size: 48px;
+      margin: 0;
+    }
+    .banner p {
+      font-size: 20px;
+      margin: 20px 0;
+    }
+    .banner a {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #ff5733;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 18px;
+    }
+    .banner a:hover {
+      background-color: #e64e2d;
+    }
+     /* Categories Section */
+    .categories {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 50px 20px;
+      background-color: #f9f9f9;
+    }
+    .category {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 250px;
+      margin: 15px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .category:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    }
+    .category h3 {
+      font-size: 22px;
+      margin: 15px 0;
+    }
+    .category p {
+      font-size: 16px;
+      color: blueviolet;
+    }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </div>
+<div class="banner">
+    <h1>Welcome to TWEAQUE</h1>
+    <p>Your Digital Marketing Partner for Growth</p>
+    <a href="#services">Explore Services</a>
+  </div>
+    <div style="padding:20px;">
+    
+        <p class="subhead"> This is a simple example of a navbar with Home, About Us, and Contact pages.</p>
+   <!-- Categories Section -->
+  <section class="categories" id="categories">
+    <div class="category">
+      <h3>SEO</h3>
+      <p>Optimize your site to rank higher and attract organic traffic.</p>
+    </div>
+    <div class="category">
+      <h3>Web Design</h3>
+      <p>Create engaging and responsive websites for your brand.</p>
+    </div>
+    <div class="category">
+      <h3>Social Media</h3>
+      <p>Boost your online presence with tailored campaigns.</p>
+    </div>
+    <div class="category">
+      <h3>Content Creation</h3>
+      <p>Engage your audience with powerful content strategies.</p>
+    </div>
+      </div>
+</body>
+</html>

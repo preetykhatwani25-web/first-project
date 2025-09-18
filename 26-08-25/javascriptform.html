@@ -1,0 +1,65 @@
+ <!DOCTYPE html>
+ <html> 
+ 
+    <style>
+        #output {
+            color: blueviolet;
+            font-size: large
+        
+        }
+         .form{
+            width: 50px;
+            height: 50px;
+        }
+        #heyoutput{
+            color: blueviolet;
+
+        }
+    </style>
+ 
+<H3>ENTER YOUR NAME</H3>
+ <BODY>
+    <div class="form">
+    <input type="text" id="nameinput" placeholder="enter your name">
+    <input type="text"id="hey" placeholder="enter your number">
+    <input type="text"id="hello" placeholder="enter your email">
+    <input type="text"id="pretty" placeholder="enter your password">
+    <button onclick="printname()">submit</button>
+    <div id="output"></div>
+    <div id="heyoutput"></div>
+    
+
+
+    </div>
+    
+    
+    
+    <script>
+    function printname() {
+    const name= document.getElementById("nameinput").value;
+    console.log(name)
+    // document.getElementById("output").innerText= name;
+    const number=document.getElementById("hey").value;
+    // document.getElementById("heyoutput").innerText= number;
+    const email=document.getElementById("hello").value;
+    // document.getElementById("hellooutput").innerText= email;
+    const password=document.getElementById("pretty").value;
+    // document.getElementById("prettyoutput").innerText= password;/
+    if(name===''||number===''||email===''||password===''){
+        document.getElementById("output").innefunctionrText="enter all details"
+
+    }
+    else        {
+     document.getElementById("output").innerText=
+              "Name: " + name + "\n" +
+          "Number: " + number + "\n" +
+          "Email: " + email + "\n" +
+          "Password: " + password;
+
+    }
+    }
+    </script>
+
+
+ </BODY>
+ </html>
